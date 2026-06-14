@@ -9,9 +9,8 @@ from google import genai
 # Load environment variables
 load_dotenv()
 
-# Flask app
 app = Flask(__name__)
-app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024  # 10MB
+app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024  
 
 # Gemini Client
 client = genai.Client(

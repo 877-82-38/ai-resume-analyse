@@ -3,254 +3,518 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Resume Analyzer</title>
+    <title>AI Resume Analyser — by Gokulakrishnan</title>
     <link rel="stylesheet" href="/static/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content fade-in">
-            <div class="hero-badge">Powered by Claude AI</div>
-            <h1 class="hero-title">AI Resume Analyzer</h1>
-            <p class="hero-subtitle">Upload your resume and get an ATS score, skill gap analysis, and expert improvement suggestions in seconds.</p>
-            <button class="btn-primary" onclick="scrollToUpload()">
-                <span>Analyze Resume</span>
+<!-- ─── NAV ──────────────────────────────────────────────── -->
+<nav class="navbar">
+    <div class="nav-inner">
+        <div class="nav-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+            </svg>
+            <span>AI Resume Analyser</span>
+        </div>
+        <div class="nav-links">
+            <a href="#how-it-works">How It Works</a>
+            <a href="#what-is-ats">What is ATS?</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ─── HERO ──────────────────────────────────────────────── -->
+<section class="hero">
+    <div class="hero-content fade-in">
+        <div class="hero-badge">✦ Made by Gokulakrishnan · Project Demo</div>
+        <h1 class="hero-title">Analyze Your Resume<br>with <span class="hero-accent">Gemini AI</span></h1>
+        <p class="hero-subtitle">Upload your resume and instantly get an ATS compatibility score, skill gap analysis, and expert suggestions — powered by Google's Gemini AI.</p>
+        <div class="hero-cta-row">
+            <button class="btn-primary btn-lg" onclick="scrollToUpload()">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                    <polyline points="17 8 12 3 7 8"/>
+                    <line x1="12" y1="3" x2="12" y2="15"/>
+                </svg>
+                <span>Analyze My Resume</span>
+            </button>
+            <a href="#how-it-works" class="btn-ghost">
+                See how it works
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M5 12h14M12 5l7 7-7 7"/>
                 </svg>
-            </button>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number">ATS</span>
-                    <span class="stat-label">Score Check</span>
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">ATS</span>
+                <span class="stat-label">Score Check</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-number">Skills</span>
+                <span class="stat-label">Gap Analysis</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-number">AI</span>
+                <span class="stat-label">Expert Review</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-number">Free</span>
+                <span class="stat-label">No Sign-up</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── WHAT IS ATS ───────────────────────────────────────── -->
+<section class="ats-explainer" id="what-is-ats">
+    <div class="container">
+        <div class="section-label">Understanding ATS</div>
+        <h2 class="section-title">What is an ATS Score?</h2>
+        <p class="section-sub">Before your resume ever reaches a human recruiter, it must pass through an Applicant Tracking System (ATS). Here's what that means for you.</p>
+
+        <div class="ats-grid">
+            <div class="ats-explainer-card">
+                <div class="ats-icon ats-icon-blue">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
                 </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-number">Skills</span>
-                    <span class="stat-label">Gap Analysis</span>
+                <h3>What is ATS?</h3>
+                <p>An <strong>Applicant Tracking System</strong> is software used by 98% of Fortune 500 companies to automatically screen, sort, and rank resumes before a human ever sees them. If your resume doesn't pass ATS filters, it gets rejected instantly — no matter how qualified you are.</p>
+            </div>
+            <div class="ats-explainer-card">
+                <div class="ats-icon ats-icon-green">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                    </svg>
                 </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-number">AI</span>
-                    <span class="stat-label">Expert Review</span>
+                <h3>How is the Score Calculated?</h3>
+                <p>Our AI evaluates your resume across <strong>4 key dimensions</strong>: formatting (can it be parsed cleanly?), keywords (do they match industry terms?), experience clarity (are achievements quantified?), and completeness (are all critical sections present?). Each is scored out of 25.</p>
+            </div>
+            <div class="ats-explainer-card">
+                <div class="ats-icon ats-icon-purple">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                </div>
+                <h3>What Score Do I Need?</h3>
+                <p>Most ATS systems use a <strong>70–75% pass threshold</strong>. A score of 75+ means your resume is likely to be seen by a recruiter. 85+ puts you in the top tier. Below 60 means significant improvements are needed — but that's exactly what this tool helps you fix.</p>
+            </div>
+            <div class="ats-explainer-card">
+                <div class="ats-icon ats-icon-orange">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h3>Why Does It Matter?</h3>
+                <p>Studies show that <strong>75% of resumes are never seen</strong> by a human recruiter because they fail ATS screening. Optimizing your resume for ATS dramatically increases your chances of getting an interview — and that's the first battle to win.</p>
+            </div>
+        </div>
+
+        <!-- ATS Score Legend -->
+        <div class="score-legend">
+            <h3>ATS Score Guide</h3>
+            <div class="legend-bar-container">
+                <div class="legend-bar">
+                    <div class="legend-segment seg-red">0–40</div>
+                    <div class="legend-segment seg-orange">41–60</div>
+                    <div class="legend-segment seg-blue">61–80</div>
+                    <div class="legend-segment seg-green">81–100</div>
+                </div>
+                <div class="legend-labels">
+                    <span>Needs Major Work</span>
+                    <span>Fair — Improve</span>
+                    <span>Good — ATS Safe</span>
+                    <span>Excellent</span>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Upload Section -->
-    <section class="upload-section" id="upload-section">
-        <div class="container">
-            <div class="section-header">
-                <h2>Upload Your Resume</h2>
-                <p>Supports PDF and DOCX formats • Max 10MB</p>
+<!-- ─── HOW IT WORKS ───────────────────────────────────────── -->
+<section class="how-section" id="how-it-works">
+    <div class="container">
+        <div class="section-label">The Process</div>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">From upload to insights in under 30 seconds. Here's exactly what happens behind the scenes.</p>
+
+        <div class="steps-timeline">
+            <div class="step-item">
+                <div class="step-num">01</div>
+                <div class="step-body">
+                    <h3>You Upload Your Resume</h3>
+                    <p>Drag and drop or browse to select your <strong>PDF or DOCX</strong> file. We accept both formats up to 10MB. Your file is processed in memory and never stored on our servers.</p>
+                    <div class="step-tech">
+                        <span class="tech-tag">PyPDF2</span>
+                        <span class="tech-tag">python-docx</span>
+                        <span class="tech-tag">Flask</span>
+                    </div>
+                </div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item">
+                <div class="step-num">02</div>
+                <div class="step-body">
+                    <h3>Text Extraction</h3>
+                    <p>The Flask backend uses <strong>PyPDF2</strong> for PDF files and <strong>python-docx</strong> for DOCX files to extract all text content from your resume — including headers, bullet points, and sections.</p>
+                    <div class="step-tech">
+                        <span class="tech-tag">Python Backend</span>
+                        <span class="tech-tag">Text Parsing</span>
+                    </div>
+                </div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item">
+                <div class="step-num">03</div>
+                <div class="step-body">
+                    <h3>AI Analysis via Gemini</h3>
+                    <p>The extracted text is sent to <strong>Google's Gemini API</strong> with a carefully engineered prompt. Gemini analyzes the resume as an expert ATS system would — checking keywords, formatting patterns, experience descriptions, and completeness.</p>
+                    <div class="step-tech">
+                        <span class="tech-tag">Gemini API</span>
+                        <span class="tech-tag">Prompt Engineering</span>
+                        <span class="tech-tag">JSON Response</span>
+                    </div>
+                </div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item">
+                <div class="step-num">04</div>
+                <div class="step-body">
+                    <h3>Structured Results Rendered</h3>
+                    <p>Gemini returns a <strong>structured JSON response</strong> with the ATS score, breakdown, strengths, missing skills, suggestions, AI review, and recommended job titles. Vanilla JavaScript parses and animates this into the results UI.</p>
+                    <div class="step-tech">
+                        <span class="tech-tag">Vanilla JS</span>
+                        <span class="tech-tag">CSS Animations</span>
+                        <span class="tech-tag">No Frameworks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Architecture Card -->
+        <div class="arch-card">
+            <h3>Tech Architecture</h3>
+            <div class="arch-flow">
+                <div class="arch-node">
+                    <div class="arch-icon">🌐</div>
+                    <span>Browser</span>
+                    <small>HTML/CSS/JS</small>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-node">
+                    <div class="arch-icon">🐍</div>
+                    <span>Flask API</span>
+                    <small>Python Backend</small>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-node">
+                    <div class="arch-icon">📄</div>
+                    <span>Parser</span>
+                    <small>PyPDF2 / docx</small>
+                </div>
+                <div class="arch-arrow">→</div>
+                <div class="arch-node arch-node-highlight">
+                    <div class="arch-icon">🤖</div>
+                    <span>Gemini AI</span>
+                    <small>Google API</small>
+                </div>
+                <div class="arch-arrow">←</div>
+                <div class="arch-node">
+                    <div class="arch-icon">📊</div>
+                    <span>Results</span>
+                    <small>JSON → UI</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ─── UPLOAD SECTION ─────────────────────────────────────── -->
+<section class="upload-section" id="upload-section">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label" style="text-align:center;">Ready to Analyze</div>
+            <h2>Upload Your Resume</h2>
+            <p>Supports PDF and DOCX formats · Max 10MB · Processed securely in-memory</p>
+        </div>
+
+        <div class="upload-card" id="upload-card">
+            <div class="upload-area" id="drop-zone">
+                <div class="upload-icon">
+                    <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                </div>
+                <h3 class="upload-title">Drag & Drop your resume here</h3>
+                <p class="upload-subtitle">or click to browse files</p>
+                <div class="file-types">
+                    <span class="file-badge">PDF</span>
+                    <span class="file-badge">DOCX</span>
+                </div>
+                <input type="file" id="file-input" accept=".pdf,.docx" hidden>
+                <button class="btn-outline" onclick="document.getElementById('file-input').click()">
+                    Browse Files
+                </button>
             </div>
 
-            <div class="upload-card" id="upload-card">
-                <div class="upload-area" id="drop-zone">
-                    <div class="upload-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-                            <polyline points="17 8 12 3 7 8"/>
-                            <line x1="12" y1="3" x2="12" y2="15"/>
+            <div class="file-preview" id="file-preview" style="display:none;">
+                <div class="file-info">
+                    <div class="file-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
                         </svg>
                     </div>
-                    <h3 class="upload-title">Drag & Drop your resume here</h3>
-                    <p class="upload-subtitle">or click to browse files</p>
-                    <div class="file-types">
-                        <span class="file-badge">PDF</span>
-                        <span class="file-badge">DOCX</span>
+                    <div class="file-details">
+                        <span class="file-name" id="file-name">resume.pdf</span>
+                        <span class="file-size" id="file-size">0 KB</span>
                     </div>
-                    <input type="file" id="file-input" accept=".pdf,.docx" hidden>
-                    <button class="btn-outline" onclick="document.getElementById('file-input').click()">
-                        Browse Files
-                    </button>
-                </div>
-
-                <div class="file-preview" id="file-preview" style="display:none;">
-                    <div class="file-info">
-                        <div class="file-icon">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
-                                <polyline points="14 2 14 8 20 8"/>
-                            </svg>
-                        </div>
-                        <div class="file-details">
-                            <span class="file-name" id="file-name">resume.pdf</span>
-                            <span class="file-size" id="file-size">0 KB</span>
-                        </div>
-                        <button class="remove-file" onclick="removeFile()" title="Remove file">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <line x1="18" y1="6" x2="6" y2="18"/>
-                                <line x1="6" y1="6" x2="18" y2="18"/>
-                            </svg>
-                        </button>
-                    </div>
-                    <button class="btn-primary btn-full" id="analyze-btn" onclick="analyzeResume()">
-                        <span>Analyze My Resume</span>
+                    <button class="remove-file" onclick="removeFile()" title="Remove file">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="11" cy="11" r="8"/>
-                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            <line x1="18" y1="6" x2="6" y2="18"/>
+                            <line x1="6" y1="6" x2="18" y2="18"/>
                         </svg>
                     </button>
                 </div>
+                <button class="btn-primary btn-full" id="analyze-btn" onclick="analyzeResume()">
+                    <span>Analyze My Resume</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </button>
+            </div>
 
-                <div class="error-message" id="error-message" style="display:none;">
+            <div class="error-message" id="error-message" style="display:none;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="8" x2="12" y2="12"/>
+                    <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+                <span id="error-text">Something went wrong</span>
+            </div>
+
+            <div class="upload-privacy">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                Your file is processed in-memory and never stored. Analysis typically takes 5–15 seconds.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── LOADING SCREEN ────────────────────────────────────── -->
+<div class="loading-overlay" id="loading-overlay" style="display:none;">
+    <div class="loading-card">
+        <div class="spinner"></div>
+        <h3>Analyzing your resume...</h3>
+        <p>Gemini AI is reviewing your resume for ATS compatibility, skills, and expert suggestions.</p>
+        <div class="loading-steps">
+            <div class="loading-step active" id="step-1">
+                <div class="step-dot"></div>
+                <span>Extracting resume content</span>
+            </div>
+            <div class="loading-step" id="step-2">
+                <div class="step-dot"></div>
+                <span>Running ATS compatibility check</span>
+            </div>
+            <div class="loading-step" id="step-3">
+                <div class="step-dot"></div>
+                <span>Generating AI insights</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ─── RESULTS SECTION ───────────────────────────────────── -->
+<section class="results-section" id="results-section" style="display:none;">
+    <div class="container">
+        <div class="results-header">
+            <div>
+                <h2>Your Resume Analysis</h2>
+                <p class="results-sub">Powered by Gemini AI · Scroll down to see all insights</p>
+            </div>
+            <button class="btn-outline btn-sm" onclick="resetAnalysis()">↩ Analyze Another</button>
+        </div>
+
+        <!-- Score Row -->
+        <div class="score-row">
+            <div class="card score-card fade-in-up">
+                <div class="score-label">ATS Score</div>
+                <div class="score-display">
+                    <div class="score-circle" id="score-circle">
+                        <svg viewBox="0 0 120 120" class="score-svg">
+                            <circle class="score-bg" cx="60" cy="60" r="54"/>
+                            <circle class="score-fill" id="score-fill" cx="60" cy="60" r="54"/>
+                        </svg>
+                        <div class="score-number" id="score-number">0</div>
+                    </div>
+                </div>
+                <div class="score-out-of">out of 100</div>
+                <div class="score-grade" id="score-grade">—</div>
+            </div>
+
+            <div class="card breakdown-card fade-in-up">
+                <h3 class="card-title">Score Breakdown</h3>
+                <p class="card-subtitle">How each dimension contributed to your total score</p>
+                <div class="breakdown-list" id="breakdown-list"></div>
+            </div>
+
+            <div class="card jobs-card fade-in-up">
+                <h3 class="card-title">Best Fit Roles</h3>
+                <p class="card-subtitle">Based on your resume, you're a strong candidate for:</p>
+                <div class="jobs-list" id="jobs-list"></div>
+            </div>
+        </div>
+
+        <!-- Details Row -->
+        <div class="details-row">
+            <div class="card fade-in-up">
+                <div class="card-header green">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <h3 class="card-title">Strengths</h3>
+                </div>
+                <ul class="strength-list" id="strengths-list"></ul>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-header orange">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="12" cy="12" r="10"/>
                         <line x1="12" y1="8" x2="12" y2="12"/>
                         <line x1="12" y1="16" x2="12.01" y2="16"/>
                     </svg>
-                    <span id="error-text">Something went wrong</span>
+                    <h3 class="card-title">Skills to Add</h3>
                 </div>
+                <p class="card-subtitle">Consider adding these to strengthen your profile:</p>
+                <div class="skills-tags" id="skills-list"></div>
             </div>
         </div>
-    </section>
 
-    <!-- Loading Screen -->
-    <div class="loading-overlay" id="loading-overlay" style="display:none;">
-        <div class="loading-card">
-            <div class="spinner"></div>
-            <h3>Analyzing your resume...</h3>
-            <p>Our AI is reviewing your resume for ATS compatibility, skills, and improvements.</p>
-            <div class="loading-steps">
-                <div class="loading-step active" id="step-1">
-                    <div class="step-dot"></div>
-                    <span>Extracting content</span>
-                </div>
-                <div class="loading-step" id="step-2">
-                    <div class="step-dot"></div>
-                    <span>Running ATS check</span>
-                </div>
-                <div class="loading-step" id="step-3">
-                    <div class="step-dot"></div>
-                    <span>Generating insights</span>
-                </div>
+        <!-- Suggestions -->
+        <div class="card suggestions-card fade-in-up">
+            <div class="card-header blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                </svg>
+                <h3 class="card-title">Improvement Suggestions</h3>
             </div>
+            <ul class="suggestions-list" id="suggestions-list"></ul>
+        </div>
+
+        <!-- AI Review -->
+        <div class="card ai-review-card fade-in-up">
+            <div class="card-header purple">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                </svg>
+                <h3 class="card-title">AI Expert Review</h3>
+            </div>
+            <div class="ai-review-text" id="ai-review-text"></div>
+        </div>
+
+        <div class="results-footer">
+            <button class="btn-primary" onclick="resetAnalysis()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 4 23 10 17 10"/>
+                    <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/>
+                </svg>
+                <span>Analyze Another Resume</span>
+            </button>
         </div>
     </div>
+</section>
 
-    <!-- Results Section -->
-    <section class="results-section" id="results-section" style="display:none;">
-        <div class="container">
-            <div class="results-header">
-                <h2>Your Resume Analysis</h2>
-                <button class="btn-outline btn-sm" onclick="resetAnalysis()">Analyze Another</button>
-            </div>
+<!-- ─── FAQ ───────────────────────────────────────────────── -->
+<section class="faq-section" id="faq">
+    <div class="container">
+        <div class="section-label">Common Questions</div>
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-sub">Everything you need to know about using this tool.</p>
 
-            <!-- ATS Score Card -->
-            <div class="score-row">
-                <div class="card score-card fade-in-up">
-                    <div class="score-label">ATS Score</div>
-                    <div class="score-display">
-                        <div class="score-circle" id="score-circle">
-                            <svg viewBox="0 0 120 120" class="score-svg">
-                                <circle class="score-bg" cx="60" cy="60" r="54"/>
-                                <circle class="score-fill" id="score-fill" cx="60" cy="60" r="54"/>
-                            </svg>
-                            <div class="score-number" id="score-number">0</div>
-                        </div>
-                    </div>
-                    <div class="score-out-of">out of 100</div>
-                    <div class="score-grade" id="score-grade">—</div>
-                </div>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Is my resume data stored or shared?</summary>
+                <p>No. Your resume is processed entirely in-memory on the server. It is never saved to a database, stored on disk, or shared with any third party. Once the analysis is complete, the file data is discarded.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What AI model is used for the analysis?</summary>
+                <p>This tool uses <strong>Gemini AI</strong> from Google via the official Gemini API. The model is prompted to act as an ATS expert and senior career coach, returning structured JSON that gets rendered into the results UI.</p>
+            </details>
+            <details class="faq-item">
+                <summary>How accurate is the ATS score?</summary>
+                <p>The score is an AI estimation based on common ATS criteria — it's not generated by an actual ATS system. Real ATS scores vary by employer, job role, and the specific software they use. Think of this score as a strong directional guide, not an absolute number.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What file formats are supported?</summary>
+                <p>PDF and DOCX files are supported, up to 10MB. For PDFs, text must be selectable (scanned image PDFs won't work). For DOCX, standard Word documents work best. Files with heavy graphics or unusual formatting may produce partial results.</p>
+            </details>
+            <details class="faq-item">
+                <summary>How long does the analysis take?</summary>
+                <p>Typically 5–15 seconds, depending on resume length and API response time. The loading screen shows step-by-step progress while you wait.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can I use this tool to improve my resume before applying?</summary>
+                <p>Yes — that's exactly what it's built for. After getting your analysis, implement the suggestions, then re-upload your updated resume to see your new score. Iterating 2–3 times typically produces a significantly stronger resume.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What tech stack powers this project?</summary>
+                <p>This is a project built by <strong>Gokulakrishnan</strong> using <strong>Flask</strong> (Python backend), <strong>PyPDF2</strong> and <strong>python-docx</strong> for file parsing, <strong>Google Gemini API</strong> for AI analysis, and pure <strong>HTML5 + CSS3 + Vanilla JavaScript</strong> for the frontend. No frameworks, no Bootstrap, no React.</p>
+            </details>
+        </div>
+    </div>
+</section>
 
-                <div class="card breakdown-card fade-in-up">
-                    <h3 class="card-title">Score Breakdown</h3>
-                    <div class="breakdown-list" id="breakdown-list">
-                        <!-- Filled by JS -->
-                    </div>
-                </div>
-
-                <div class="card jobs-card fade-in-up">
-                    <h3 class="card-title">Best Fit Roles</h3>
-                    <p class="card-subtitle">Based on your resume, you're a strong candidate for:</p>
-                    <div class="jobs-list" id="jobs-list">
-                        <!-- Filled by JS -->
-                    </div>
-                </div>
-            </div>
-
-            <!-- Details Row -->
-            <div class="details-row">
-                <!-- Strengths -->
-                <div class="card fade-in-up">
-                    <div class="card-header green">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="20 6 9 17 4 12"/>
-                        </svg>
-                        <h3 class="card-title">Strengths</h3>
-                    </div>
-                    <ul class="strength-list" id="strengths-list">
-                        <!-- Filled by JS -->
-                    </ul>
-                </div>
-
-                <!-- Missing Skills -->
-                <div class="card fade-in-up">
-                    <div class="card-header orange">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10"/>
-                            <line x1="12" y1="8" x2="12" y2="12"/>
-                            <line x1="12" y1="16" x2="12.01" y2="16"/>
-                        </svg>
-                        <h3 class="card-title">Skills to Add</h3>
-                    </div>
-                    <p class="card-subtitle">Consider adding these to strengthen your profile:</p>
-                    <div class="skills-tags" id="skills-list">
-                        <!-- Filled by JS -->
-                    </div>
-                </div>
-            </div>
-
-            <!-- Suggestions -->
-            <div class="card suggestions-card fade-in-up">
-                <div class="card-header blue">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+<!-- ─── FOOTER ────────────────────────────────────────────── -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="nav-logo" style="color:#fff; justify-content:center; margin-bottom:8px;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
                     </svg>
-                    <h3 class="card-title">Improvement Suggestions</h3>
+                    <span>AI Resume Analyser</span>
                 </div>
-                <ul class="suggestions-list" id="suggestions-list">
-                    <!-- Filled by JS -->
-                </ul>
+                <p>An AI Resume Analyser built by <strong style="color:#fff;">Gokulakrishnan</strong></p>
             </div>
-
-            <!-- AI Review -->
-            <div class="card ai-review-card fade-in-up">
-                <div class="card-header purple">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1a1 1 0 010 2h-1v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1H2a1 1 0 010-2h1a7 7 0 017-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 012-2z"/>
-                    </svg>
-                    <h3 class="card-title">AI Expert Review</h3>
-                </div>
-                <div class="ai-review-text" id="ai-review-text">
-                    <!-- Filled by JS -->
-                </div>
-            </div>
-
-            <div class="results-footer">
-                <button class="btn-primary" onclick="resetAnalysis()">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <polyline points="23 4 23 10 17 10"/>
-                        <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/>
-                    </svg>
-                    <span>Analyze Another Resume</span>
-                </button>
+            <div class="footer-links">
+                <a href="#what-is-ats">What is ATS?</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+                <a href="#upload-section">Analyze Resume</a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>AI Resume Analyzer &mdash; Powered by Claude AI &mdash; Built with Flask</p>
+        <div class="footer-bottom">
+            <p>Built with Flask · Gemini API · PyPDF2 · python-docx · Vanilla JS · Pure CSS</p>
         </div>
-    </footer>
+    </div>
+</footer>
 
-    <script src="/static/js/main.js"></script>
+<script src="/static/js/main.js"></script>
 </body>
 </html>
